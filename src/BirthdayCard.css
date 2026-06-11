@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.birthday-container {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #ff9a9e 0%,
+    #fad0c4 40%,
+    #fbc2eb 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  padding: 20px;
+}
+
+.card {
+  width: 420px;
+  max-width: 95%;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(15px);
+  border-radius: 30px;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  animation: cardFloat 4s ease-in-out infinite;
+}
+
+@keyframes cardFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.glow {
+  position: absolute;
+  inset: -3px;
+  border-radius: 30px;
+  background: linear-gradient(
+    45deg,
+    #ff4d8d,
+    #ffb6c1,
+    #ff69b4,
+    #ffd6e7
+  );
+  z-index: -1;
+  filter: blur(15px);
+  opacity: 0.7;
+}
+
+.card h1 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.photo-frame {
+  width: 180px;
+  height: 180px;
+  margin: auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid white;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.8);
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.message {
+  margin-top: 25px;
+  color: white;
+  font-size: 1rem;
+  line-height: 1.8;
+  font-weight: 500;
+}
+
+.love-btn {
+  margin-top: 25px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff4d8d;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.love-btn:hover {
+  transform: scale(1.08);
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: -20px;
+  animation: floatHeart 8s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes floatHeart {
+  from {
+    transform: translateY(0);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
